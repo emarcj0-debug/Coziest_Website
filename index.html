@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COZIEST - Modern Streetwear</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+  <nav class="coz-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">COZIEST</a>
+      <button class="nav-toggle" onclick="document.querySelector('.nav-center').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-center">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="about/about.html">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="login.html" title="Account"><i class="fa-regular fa-user"></i></a>
+        <a href="cart.html" class="cart-wrapper" title="Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <section class="coz-hero">
+    <div class="hero-content">
+      <p class="hero-tag">New Collection 2025</p>
+      <h1>Style That Speaks for You</h1>
+      <p>Explore our curated collection of modern streetwear, designed for comfort and crafted with quality.</p>
+      <div class="hero-buttons">
+        <a href="products.html" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="about/about.html" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+  </section>
+  <div class="section-header reveal"><p class="tag">Curated For You</p><h2>Featured Products</h2></div>
+  <section class="featured-strip">
+    <div class="featured-grid-home reveal-stagger">
+      <div class="product-card">
+        <div class="card-img">
+          <img src="Images/men2.jpg" alt="Black Dragon" />
+          <button class="wish"><i class="fa-regular fa-heart"></i></button>
+          <div class="quick-add">
+            <button class="add-cart-btn" onclick="CoziestCart.add('Black Dragon','900','Images/men2.jpg')"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-body"><h3>Black Dragon</h3><p class="price">&#8369;900.00</p></div>
+      </div>
+      <div class="product-card">
+        <div class="card-img">
+          <img src="Images/men.jpg" alt="Black Panther" />
+          <button class="wish"><i class="fa-regular fa-heart"></i></button>
+          <div class="quick-add">
+            <button class="add-cart-btn" onclick="CoziestCart.add('Black Panther','900','Images/men.jpg')"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-body"><h3>Black Panther</h3><p class="price">&#8369;900.00</p></div>
+      </div>
+      <div class="product-card">
+        <div class="card-img">
+          <img src="Images/men1.jpg" alt="Ballin 17" />
+          <button class="wish"><i class="fa-regular fa-heart"></i></button>
+          <div class="quick-add">
+            <button class="add-cart-btn" onclick="CoziestCart.add('Ballin 17','900','Images/men1.jpg')"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-body"><h3>Ballin 17</h3><p class="price">&#8369;900.00</p></div>
+      </div>
+      <div class="product-card">
+        <div class="card-img">
+          <img src="Images/men3.jpg" alt="Street Dizz" />
+          <button class="wish"><i class="fa-regular fa-heart"></i></button>
+          <div class="quick-add">
+            <button class="add-cart-btn" onclick="CoziestCart.add('Street Dizz','900','Images/men3.jpg')"><i class="fa-solid fa-bag-shopping"></i> Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-body"><h3>Street Dizz</h3><p class="price">&#8369;900.00</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="about-strip reveal">
+    <h2>Wear the Culture</h2>
+    <p>Coziest was born from the streets of Manila - a love letter to Filipino creativity, boldness, and self-expression through fashion.</p>
+    <a href="about/about.html" class="btn btn-outline">Read Our Story <i class="fa-solid fa-arrow-right"></i></a>
+  </section>
+  <section class="newsletter reveal">
+    <h2>Stay in the Loop</h2>
+    <p>Subscribe for early drops, exclusive offers, and style tips.</p>
+    <form onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+      <input type="email" placeholder="you@email.com" required />
+      <button type="submit" class="btn btn-dark btn-sm">Subscribe</button>
+    </form>
+  </section>
+  <footer class="coz-footer reveal">
+    <div class="footer-inner">
+      <div class="brand-col">
+        <span class="brand-name">COZIEST</span>
+        <p>Modern streetwear rooted in Filipino culture. Designed for comfort, crafted with quality.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://twitter.com" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://tiktok.com" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div><h4>Shop</h4><ul><li><a href="products.html">Men's Collection</a></li><li><a href="products.html">Women's Collection</a></li><li><a href="products.html">New Arrivals</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#">Shipping &amp; Returns</a></li><li><a href="#">FAQ</a></li><li><a href="#">Contact Us</a></li></ul></div>
+      <div><h4>Stores</h4><ul><li>Angeles City</li><li>Manila</li><li>Cebu</li></ul></div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 Coziest. All rights reserved.</div>
+  </footer>
+  <script src="cart.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>
